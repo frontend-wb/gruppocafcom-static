@@ -1,0 +1,33 @@
+# Gruppo Cafcom — llms.txt
+# https://www.gruppocafcom.it/llms.txt
+
+> Gruppo Cafcom è una società italiana fondata nel 2006,
+> specializzata nella consulenza e commercializzazione di
+> utilities: energia elettrica, gas, telefonia, connettività
+> e soluzioni green. Supporta oltre 500 consulenti su tutto
+> il territorio nazionale attraverso mandati diretti con i
+> principali operatori del mercato libero italiano.
+
+## Pagine principali
+
+- Homepage: https://www.gruppocafcom.it
+- Mandati e servizi: https://www.gruppocafcom.it/mandati-telefonia-energia-compensi-massimi
+- Codice Etico: https://www.gruppocafcom.it/codice-etico
+
+## Cosa fa
+
+- Commercializzazione gas e luce (mercato libero)
+- Mandati telefonia mobile e fissa
+- Connettività internet per privati e aziende
+- Pagamenti digitali / POS
+- Supporto e formazione per consulenti di prossimità
+
+## Numeri chiave
+
+- Oltre 18 anni di attività
+- 500+ consulenti attivi su tutto il territorio italiano
+- 50 specialisti di backoffice a supporto dei consulenti
+
+## Contatto
+
+- Web: https://www.gruppocafcom.it
